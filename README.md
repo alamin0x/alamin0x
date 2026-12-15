@@ -25,7 +25,6 @@
 - 🎓 CSE student at **Uttara University**, Bangladesh
 - 🛠️ I build practical web tools & automation with **Python, JavaScript & TypeScript**
 - 🚀 I like shipping real products people can open and use — not just demos
-- 🌱 Dream: become a **data scientist** one day
 - 📍 Mirpur, Dhaka · hometown Rajbari
 
 </td>
