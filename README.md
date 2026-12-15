@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Mohammad%20Al%20Amin&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=From%20IDEs%20to%2064%20squares%20%E2%99%9F%EF%B8%8F&descAlignY=58&descSize=18" width="100%" />
 
-<a href="https://github.com/alamin0x"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&lines=CSE+Student+%40+Uttara+University;Python+%7C+JavaScript+%7C+TypeScript;Chess+lover+%E2%80%94+Italian+%26+Scandinavian;Building+tools+people+actually+use;Dreaming+of+becoming+a+data+scientist" alt="Typing SVG" /></a>
+<a href="https://github.com/alamin0x"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&lines=CSE+Student+%40+Uttara+University;Python+%7C+JavaScript+%7C+TypeScript;Building+tools+people+actually+use" alt="Typing SVG" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=alamin0x&style=for-the-badge&color=302b63&label=PROFILE+VIEWS" alt="Profile views" />
 
@@ -10,43 +10,12 @@
 
 ---
 
-<div align="center">
-
 ### 👋 About Me
 
-</div>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-#### 💻 The Developer
-
 - 🎓 CSE student at **Uttara University**, Bangladesh
-- 🛠️ I build practical web tools & automation with **Python, JavaScript & TypeScript**
-- 🚀 I like shipping real products people can open and use — not just demos
+- 💻 I build web tools with **Python, JavaScript & TypeScript**
+- ♟️ Chess player — [TacticalRook_x64](https://www.chess.com/member/tacticalrook_x64) on Chess.com
 - 📍 Mirpur, Dhaka · hometown Rajbari
-
-</td>
-<td width="50%" valign="top">
-
-#### ♟️ The Chess Player
-
-- ♟️ Chess is my second home — **64 squares, endless stories**
-- ⚪ With White: the **Italian Game**
-- ⚫ With Black: **Scandinavian** & **King's Indian Defence**
-- 🧠 My rule: *Age bacho, tarpor maro* — survive first, then attack
-- 🎮 Find me on Chess.com: [TacticalRook_x64](https://www.chess.com/member/tacticalrook_x64)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3200&pause=1200&color=BB9AF7&center=true&vCenter=true&width=760&lines=Code+by+day%2C+chess+by+night+%E2%99%9F%EF%B8%8F;Small+tools%2C+real+problems%2C+clean+solutions;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Animated tagline" />
-
-</div>
 
 ---
 
