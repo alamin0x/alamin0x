@@ -93,7 +93,6 @@
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=alamin0x&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alamin0x&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 
 </div>
 
